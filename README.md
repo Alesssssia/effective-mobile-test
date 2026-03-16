@@ -38,7 +38,7 @@ docker-compose down
     
 
 ## 📁 Структура
-
+```
 ├── backend/
 │   ├── Dockerfile
 │   └── app.py
@@ -46,3 +46,4 @@ docker-compose down
 │   └── nginx.conf
 ├── docker-compose.yml
 └── README.md
+```
